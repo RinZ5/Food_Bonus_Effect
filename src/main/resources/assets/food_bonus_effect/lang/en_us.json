@@ -1,0 +1,13 @@
+{
+  "itemGroup.food_bonus_effect": "Example Mod Tab",
+  "block.food_bonus_effect.example_block": "Example Block",
+  "item.food_bonus_effect.example_item": "Example Item",
+
+  "food_bonus_effect.configuration.title": "Food Bonus Effect Configs",
+  "food_bonus_effect.configuration.section.food_bonus_effect.common.toml": "Food Bonus Effect Configs",
+  "food_bonus_effect.configuration.section.food_bonus_effect.common.toml.title": "Food Bonus Effect Configs",
+  "food_bonus_effect.configuration.items": "Item List",
+  "food_bonus_effect.configuration.logDirtBlock": "Log Dirt Block",
+  "food_bonus_effect.configuration.magicNumberIntroduction": "Magic Number Text",
+  "food_bonus_effect.configuration.magicNumber": "Magic Number"
+}
