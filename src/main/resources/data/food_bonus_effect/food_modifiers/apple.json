@@ -1,0 +1,13 @@
+{
+  "target": "minecraft:apple",
+  "keep_default_effects": true,
+  "added_effects": [
+    {
+      "effect": "minecraft:speed",
+      "duration": 200,
+      "amplifier": 0,
+      "probability": 1.0,
+      "show_particles": false
+    }
+  ]
+}

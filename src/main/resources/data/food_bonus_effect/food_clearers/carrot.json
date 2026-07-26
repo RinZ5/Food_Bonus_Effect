@@ -1,0 +1,4 @@
+{
+  "target": "minecraft:carrot",
+  "clears": ["minecraft:hunger", "minecraft:poison"]
+}
