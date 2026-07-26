@@ -8,6 +8,16 @@ plugins {
     id 'com.diffplug.spotless' version '6.25.0'
 }
 
+spotless {
+    java {
+        target 'src/*/java/**/*.java'
+        eclipse().configFile('config/formatter.xml')
+        removeUnusedImports()
+        trimTrailingWhitespace()
+        endWithNewline()
+    }
+}
+
 checkstyle {
     toolVersion = '10.12.5'
     configFile = file("${rootDir}/config/checkstyle.xml")
